@@ -1,17 +1,17 @@
-# UI Automation — Urban Routes
+<div align="center">
 
-[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python)](.)
-[![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?style=flat-square&logo=selenium)](.)
-[![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest)](.)
-[![POM](https://img.shields.io/badge/POM-Page%20Object%20Model-2E5FA3?style=flat-square)](.)
-[![CDP](https://img.shields.io/badge/CDP-Network%20Interception-FF6C37?style=flat-square)](.)
-[![Status](https://img.shields.io/badge/Status-Complete-green?style=flat-square)](.)
+<img src=".github/readme/header.svg" width="100%" alt="UI Automation — Urban Routes"/>
+
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=flat-square&logo=python&logoColor=3776AB&labelColor=000000)](.) [![Selenium](https://img.shields.io/badge/Selenium-WebDriver-43B02A?style=flat-square&logo=selenium&logoColor=43B02A&labelColor=000000)](.) [![pytest](https://img.shields.io/badge/pytest-000000?style=flat-square&logo=pytest&logoColor=0A9EDC)](.) [![POM](https://img.shields.io/badge/POM-Page%20Object%20Model-2E5FA3?style=flat-square&labelColor=000000)](.) [![CDP](https://img.shields.io/badge/CDP-Network%20Interception-FF6C37?style=flat-square&labelColor=000000)](.) [![Status](https://img.shields.io/badge/Status-Complete-3fb950?style=flat-square&labelColor=000000)](.)
+
+</div>
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
-## 📌 At a glance · En resumen
+<a id="-at-a-glance--en-resumen"></a>
+<img src=".github/readme/s01.svg" width="100%" alt="At a glance · En resumen"/>
 
-| | |
+| Field · Campo | Detail · Detalle |
 |---|---|
 | **Type · Tipo** | UI test automation (end to end) · Automatización de UI (de punta a punta) |
 | **Context · Contexto** | TripleTen QA Engineering bootcamp |
@@ -20,9 +20,9 @@
 | **Result · Resultado** | 9 tests, all passing, including SMS code read through CDP · 9 pruebas en verde, incluido el código SMS leído con CDP |
 | **Skills · Habilidades** | Page Object Model, explicit waits, network log interception · Page Object Model, esperas explícitas, intercepción de logs de red |
 
----
+<a id="-english"></a>
+<img src=".github/readme/s02.svg" width="100%" alt="English"/>
 
-## 🇺🇸 English
 
 ### The Problem
 
@@ -145,9 +145,9 @@ pytest -v main.py
 Selenium Manager downloads the matching ChromeDriver automatically.
 The test server was a temporary TripleTen sandbox. To run the suite, start a new server and paste its URL into `urban_routes_url` in `data.py`.
 
----
+<a id="-español"></a>
+<img src=".github/readme/s03.svg" width="100%" alt="Español"/>
 
-## 🇪🇸 Español
 
 ### El Problema
 
@@ -269,3 +269,16 @@ pytest -v main.py
 
 Selenium Manager descarga solo el ChromeDriver que corresponde.
 El servidor de pruebas era un entorno temporal de TripleTen. Para ejecutar la suite, inicia un servidor nuevo y pega su URL en `urban_routes_url` dentro de `data.py`.
+
+<br>
+
+<div align="center">
+
+<a href="https://github.com/AMluisXVI"><img src="https://img.shields.io/badge/MORE_PROJECTS-000000?style=flat-square&logo=github&logoColor=e6edf3"/></a>
+<a href="https://amluisxvi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-000000?style=flat-square&logo=googlechrome&logoColor=ffb86c"/></a>
+<a href="https://www.linkedin.com/in/amluis16/"><img src="https://img.shields.io/badge/LINKEDIN-000000?style=flat-square&logo=linkedin&logoColor=58a6ff"/></a>
+
+<br><br>
+<img src=".github/readme/footer.svg" width="100%"/>
+
+</div>
