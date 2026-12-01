@@ -9,6 +9,17 @@
 
 🇺🇸 [English](#-english) · 🇪🇸 [Español](#-español)
 
+## 📌 At a glance · En resumen
+
+| | |
+|---|---|
+| **Type · Tipo** | UI test automation (end to end) · Automatización de UI (de punta a punta) |
+| **Context · Contexto** | TripleTen QA Engineering bootcamp |
+| **Tools · Herramientas** | Python, Selenium WebDriver, pytest, Chrome DevTools Protocol |
+| **Scope · Alcance** | Full taxi ordering flow in Urban Routes · Flujo completo de pedido de taxi en Urban Routes |
+| **Result · Resultado** | 9 tests, all passing, including SMS code read through CDP · 9 pruebas en verde, incluido el código SMS leído con CDP |
+| **Skills · Habilidades** | Page Object Model, explicit waits, network log interception · Page Object Model, esperas explícitas, intercepción de logs de red |
+
 ---
 
 ## 🇺🇸 English
