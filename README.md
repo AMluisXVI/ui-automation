@@ -123,6 +123,17 @@ PASSED  test_driver_info_appears
 
 The full E2E flow is automated. It runs in under 2 minutes. It handles real SMS verification without manual intervention. It can be integrated into a CI/CD pipeline.
 
+### How to Run
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pytest -v main.py
+```
+
+Selenium Manager downloads the matching ChromeDriver automatically.
+The test server was a temporary TripleTen sandbox. To run the suite, start a new server and paste its URL into `urban_routes_url` in `data.py`.
+
 ---
 
 ## 🇪🇸 Español
@@ -236,3 +247,14 @@ PASSED  test_driver_info_appears
 | Asignación de conductor | ✅ |
 
 El flujo E2E completo está automatizado. Se ejecuta en menos de 2 minutos. Maneja verificación SMS real sin intervención manual. Listo para integrarse en un pipeline CI/CD.
+
+### Cómo Ejecutarlo
+
+```bash
+python -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
+pytest -v main.py
+```
+
+Selenium Manager descarga solo el ChromeDriver que corresponde.
+El servidor de pruebas era un entorno temporal de TripleTen. Para ejecutar la suite, inicia un servidor nuevo y pega su URL en `urban_routes_url` dentro de `data.py`.
